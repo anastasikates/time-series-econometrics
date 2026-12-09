@@ -1,0 +1,5 @@
+model,MAE,RMSE,AIC,converged,warnings
+"ARIMA(1,1,1)",4.363866,5.172763,320.420010,True,Non-stationary starting autoregressive parameters found. Using zeros as starting parameters.
+"ARIMA(0,1,14)",4.843492,5.758225,304.950558,True,
+"ARIMA(4,1,0)",5.065905,5.873913,304.817814,True,
+Naive,10.071250,11.002655,,True,

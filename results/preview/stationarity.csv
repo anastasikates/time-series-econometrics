@@ -1,0 +1,5 @@
+series,deterministic_terms,ADF_stat,ADF_p,KPSS_stat,KPSS_p_bound
+CPI level,ct,-3.179756,0.088512,0.338295,0.010000
+Log real GDP per capita,ct,-2.485965,0.335014,0.210330,0.012126
+CPI first difference (index points),c,-2.795504,0.058919,0.933294,0.010000
+Real GDP per capita log growth (%),c,-7.076527,0.000000,0.249001,0.100000

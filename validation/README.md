@@ -1,0 +1,3 @@
+# Independent reference check
+
+`preview.py` was executed with Python and the package versions in `requirements.txt`. It generates the preview metrics and plots directly from `data/us_macro_quarterly.csv`. The committed SVG charts render the same reference results. It fits three fixed ARIMA models with drift and a last-observation naive baseline to the same chronological split as the R pipeline. The R `auto.arima`, ARDL and seasonal modules are not tested by this script. Estimation algorithms and stationarity test implementations may differ across R and Python; exact numerical parity is not expected.

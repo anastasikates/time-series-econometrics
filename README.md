@@ -22,7 +22,7 @@ The original CPI, GDP and wage data files were not supplied with the exercise sc
 
 ## Methodology and preliminary results
 
-![Macroeconomic time series](figures/preview/macro_transformations.png)
+![Macroeconomic time series](figures/preview/macro_transformations.svg)
 
 **Validation design.** Train on 1959 Q1–2006 Q3 (191 quarters) and reserve the last 12 quarters (2006 Q4–2009 Q3) for a fixed-origin, multi-step forecast comparison. No random split is used. RMSE is the ranking metric; MAE provides a complementary measure. Errors are in CPI index points, not percentage inflation.
 
@@ -35,15 +35,17 @@ The following results are an **independently executed Python reference preview**
 | ARIMA(4,1,0) | 5.07 | 5.87 |
 | Naive (last observed value) | 10.07 | 11.00 |
 
-![CPI forecast versus observations](figures/preview/cpi_holdout.png)
+![CPI forecast versus observations](figures/preview/cpi_holdout.svg)
 
-![Model comparison](figures/preview/model_comparison.png)
+![Model comparison](figures/preview/model_comparison.svg)
 
 **Interpretation.** Among the fixed orders evaluated in the preview, ARIMA(1,1,1) has the lowest holdout RMSE, approximately 53% below the naive baseline. The lower training AIC of ARIMA(4,1,0) does not translate into the lowest holdout error. The holdout includes the global financial crisis, during which the forecasts miss the sharp CPI decline. This is a useful illustration of the limitations of purely historical models under economic shocks.
 
 The ADF and KPSS preview tests support stationarity of real GDP per capita log growth at the 5% level. CPI levels and CPI first differences do not provide comparable evidence of stationarity in this sample (ADF fails to reject a unit root; KPSS rejects the corresponding stationarity null at 5%). The R pipeline retains the original CPI-change model specifications as exploratory candidates, not as proof of stationarity.
 
 See the underlying [metrics](results/preview/cpi_holdout_metrics.csv), [predictions](results/preview/cpi_holdout_predictions.csv), and [stationarity tests](results/preview/stationarity.csv). All three fixed fits converged in the preview. The ARIMA(1,1,1) fit issued a starting-parameter warning; it is recorded in the metrics file.
+
+The committed preview charts are SVG renderings of the verified Python reference data; the reference script regenerates its own SVG charts.
 
 ## Repository structure
 
